@@ -30,6 +30,13 @@ Unreleased
   them concurrently. Fixes Confidoo settings being overwritten by a second
   neutralization after restoring a database.
 
+**Libraries**
+
+* Odoo >= 18: bump ``adlfs`` from 2024.12 to 2026.8, and drop
+  ``azure-datalake-store`` which it no longer depends on.
+  ``AzureBlobFileSystem.protocol`` is now ``("abfs", "az", "abfss")``
+  instead of ``"abfs"``.
+
 5.5.8 (2026-11-17)
 ++++++++++++++++++
 
