@@ -37,7 +37,7 @@ services:
 
   # can be useful for dev when longpolling is required
   nginx:
-    image: ghcr.io/camptocamp/docker-odoo-nginx:1.12.2
+    image: ghcr.io/camptocamp/docker-odoo-nginx:1.13.0
     ports:
       - 80:80
     depends_on:
