@@ -2,21 +2,17 @@
 set -eo pipefail
 
 ODOO_PACKAGE="\
-    antiword \
     ca-certificates \
     curl \
     dirmngr \
     expect \
-    ghostscript \
     gnupg2 \
-    graphviz \
     less \
     libmagic1 \
     libxslt1.1 \
     nano \
     node-clean-css \
     node-less \
-    poppler-utils \
     tcl \
     xfonts-75dpi \
     xfonts-base \

@@ -37,6 +37,14 @@ Unreleased
   ``AzureBlobFileSystem.protocol`` is now ``("abfs", "az", "abfss")``
   instead of ``"abfs"``.
 
+**Build**
+
+* Stop installing ``antiword``, ``ghostscript``, ``graphviz`` and
+  ``poppler-utils``. They mirrored the old Recommends of Odoo's Debian package,
+  which upstream dropped in 2016, and no supported Odoo version needs them.
+  Projects that rely on them (e.g. ``pdftotext`` or ``pdftoppm`` from Poppler)
+  must install them in their own Dockerfile.
+
 5.5.8 (2026-11-17)
 ++++++++++++++++++
 
